@@ -19,7 +19,7 @@ export default function IndexScreen() {
     setItemCount((prev) => prev + 1);
     setTotalPrice((prev) => prev + item.price);
   };
-
+// Q3: Reset selected item count and order total back to zero
   const handleClear = () => {
     setItemCount(0);
     setTotalPrice(0);
